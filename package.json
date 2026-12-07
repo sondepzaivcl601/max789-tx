@@ -1,0 +1,12 @@
+{
+  "name": "max789-latest-api",
+  "version": "1.0.0",
+  "description": "API max789: phien moi nhat, 20 phien gan nhat, health",
+  "main": "max789.js",
+  "scripts": {
+    "start": "node max789.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
